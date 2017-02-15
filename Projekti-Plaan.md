@@ -1,7 +1,7 @@
 # Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada
 
 ## Keeled
-Otsustasime, et primeeriks kasutame Ruby. Meie jaoks see on uus keel, mida tahaks proovida veebi rakenduses.
+Otsustasime, et praimeeriks kasutame Ruby. Meie jaoks see on uus keel, mida tahaks proovida veebi rakenduses.
 Lisaks kasutame natuke php-et disaini jaoks. Css ka, sest ilma seda on lihtsalt rakse teha veebi leht.
 
 

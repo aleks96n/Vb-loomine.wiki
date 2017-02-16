@@ -7,12 +7,15 @@ Lisaks kasutame natuke php-et disaini jaoks. Css ka, sest ilma seda on lihtsalt 
 
 ## Tehnoloogiad
 Veebis leidsime ühe app creator-i nimega Heroku mis töötab ilusasti git-iga. *Insert local server here*. Nagu juba öeldud, kasutame Git repo jaoks. 
-Programeerimise jaoks kasutame Atom, mis lihtsalt võimaldab kirjutada mis tahes keeles. Lihtne ja kiire programm.
+Programeerimise jaoks kasutame Atom, mis lihtsalt võimaldab kirjutada mis tahes keeles. Lihtne ja kiire programm. Intellij, RubyMine, Gliffy.
 
 ## Meeskond:
 
-Tba
+Aleksis - flex
 
+Aleksander - flex
+
+Andrei - flex
 
 
 

@@ -16,8 +16,8 @@ Projekti kirjutamiseks kasutame serverit Heroku - pilv PaaS platvorm
 Koodi kirjutammiseks kasutame Atom - teksiti redaktor; IntelliJ, RubiMine - koodi kirjutamiseks; WireframeSketcher - projekti prototüüpi joonistamine
 
 ## Meeskond:
-Aleksis Zalitis
-Aleksander Nikolajev
-Andrei Voitenko
+*Aleksis Zalitis
+*Aleksander Nikolajev
+*Andrei Voitenko
 
 Meie meeskond otsustas töötada ilma rollideta - ei ole juhti ja kõik meeskonna liiged töötavad võrdselt. Töö ülesanded me jagame meeskonna vahel iga etappi algul. Iga nädal meeskond kohtub, et arutada tööd mis on juba valmis, mida tuleb veel teha. Aga tööd teeb iga liige kodus ise.

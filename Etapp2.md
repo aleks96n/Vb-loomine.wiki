@@ -10,4 +10,6 @@ Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)
 
 Veebilehel sisu esitamine kaardil
 
+https://vb-rakenduse-projekt.herokuapp.com/
+
 No work plan, forgot :p

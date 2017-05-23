@@ -1,7 +1,5 @@
-Mq ne proverjali naw sait na performance, no s samogo na4ala xoteli sdelat svoi testq po performancu, no rewili 4to uwe gotovqe saitq dlja proverki performanca budut lu4we i informativnqj, 4em nawi testq.
+Alguses me tahtsime teha oma performance testid, aga pärast otsustasime, et juba tehtud testid (internetist) on parem ja informatiivsem.
 
-Mq rewili ispolzovat Doctom-monitor, gde sait pqtajetsja simulirovat 10 userov kotorqe odnovremenno pqtajutsja zaiti v sait. V zadanii bqlo napisano 20, no eto stoilo deneg.
+Meie grupp otsustas kasutada Doctom-monitor, kus proviitakse simuleerida 10 kasutajate tegevust. Ülesannes oli kirjutatud, et peab 20 kasutajat, aga tasuta oli ainult 10.
 
-Kak mq vidim po .pdf failu kotorqj naxoditsja v nawem proekte, ni proizowlo ni odnoj owibki.
-
-Takwe, owidajemqj resultat vsegda o4en blizk s nastojawim resultatom. Eto nam govorit, 4to s performance u nas problem net i sait mowet derwatsja spokojno.
+Kuidas on näha pdf failist, mis asub meie projekti kaustas, see test ei andnud mitte ühte viga, seega tulime järeldusele, et performanceˇiga pole probleeme ja veebirakendus on suuteline töötada kasutajatega.

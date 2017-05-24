@@ -7,3 +7,5 @@ Oleme testinud järgmised funktsionaalsused:
 4. Test log in
 
 Testide kaust: Vb-loomine -> test -> helpers -> selenium_test.rb
+
+Testide avamiseks on vaja alla laadida chromedriver -> panna path variables -> rake test:helpers

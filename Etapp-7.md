@@ -1,0 +1,1 @@
+Kirjutasime rapordit
